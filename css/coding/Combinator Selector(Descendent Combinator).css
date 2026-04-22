@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    div p, h1
+    {
+        background-color: yellow;
+    }
+</style>
+<body>
+    <p>combinator selector</p>
+    <div>
+        <p>we seen about the types of combinators</p>
+        <p>this topics is descendant combinator</p>
+        <h1>Rave sir</h1>
+    </div>
+    <p>need to understand property</p>
+    <p>practice clearly</p>
+</body>
+</html>

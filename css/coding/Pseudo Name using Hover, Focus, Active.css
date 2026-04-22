@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+    <style>
+        div {
+            background-color: blue;
+            color: purple;
+            padding: 50px;
+        }
+
+        div:hover {
+            background-color: red;
+            color: white;
+        }
+
+        div:focus {
+            background-color: yellowgreen;
+            color: blue;
+        }
+
+        div:active {
+            color: brown;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <h1>Welcome to Coffee Shop</h1>
+        <input type="text">
+        <p>Open/Close</p>
+    </div>
+</body>
+</html>

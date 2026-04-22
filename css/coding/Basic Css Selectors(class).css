@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .change {
+            color: blue;
+        }
+    </style>
+</head>
+<body>
+
+    <p class="change">chip chip chip</p>
+    <p class="change">color color</p>
+    <p>module module</p>
+
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div~p {
+            background-color: purple;
+            color: black;
+        }
+    </style>
+</head>
+<body>
+    <p>Css Combinators</p>
+    <p>Going to explain the concepts</p>
+    <div>
+        <p>css is very attractive</p>
+        <p>the webpage was looking so nice</p>
+        <section>
+            <p>Paragraph are not used as a child</p>
+        </section>
+    </div>
+    <p>The webpage will get a perfect styling</p>
+    <p>The execution of the coding will run properly</p>
+</body>
+</html>
